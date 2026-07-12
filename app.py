@@ -7,7 +7,7 @@ from google import genai
 # PAGE CONFIG
 # -----------------------------
 st.set_page_config(
-    page_title="🌌 VaultTalk Stateful",
+    page_title="🌌 EchoTalk Stateful",
     page_icon="🤖",
     layout="wide"
 )
@@ -28,7 +28,7 @@ if "messages" not in st.session_state:
 # SIDEBAR
 # -----------------------------
 with st.sidebar:
-    st.title("🌌 VaultTalk Stateful")
+    st.title("🌌 EchoTalk Stateful")
     st.markdown("---")
 
     user_name = st.text_input("👤 Your Name")
@@ -54,7 +54,7 @@ with st.sidebar:
 # -----------------------------
 # MAIN PAGE
 # -----------------------------
-st.title("🌌 VaultTalk Stateful")
+st.title("🌌 EchoTalk Stateful")
 st.write("Talk with different personalities from across the multiverse using Gemini AI.")
 st.markdown("---")
 
