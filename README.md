@@ -1,4 +1,4 @@
-# 🌌 VaultTalk Stateful — Memory Vault (Stateful Chatbot)
+# 🌌 EchoTalk Stateful — Memory Vault (Stateful Chatbot)
 
 MirAI School of Technology — Virtual Summer Internship 2026
 Assignment 3: The Memory Vault (Stateful Chatbot)
